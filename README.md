@@ -1,1 +1,1 @@
-# sementic_web
+# semantic_web
