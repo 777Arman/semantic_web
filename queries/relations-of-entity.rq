@@ -1,0 +1,17 @@
+# Toutes les relations entrantes et sortantes d'une entite et de ses equivalents owl:sameAs
+# (dans les deux sens, transitivement). Changer l'URI dans VALUES.
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+
+SELECT DISTINCT ?direction ?property ?other
+WHERE {
+    VALUES ?entity { <http://localhost:8080/resource/Up!_(song)> }
+    ?entity (owl:sameAs|^owl:sameAs)* ?same .
+    {
+        ?same ?property ?other .
+        BIND("sortante" AS ?direction)
+    } UNION {
+        ?other ?property ?same .
+        BIND("entrante" AS ?direction)
+    }
+}
+ORDER BY ?direction ?property ?other

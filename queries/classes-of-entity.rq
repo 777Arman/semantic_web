@@ -1,0 +1,12 @@
+# Toutes les classes d'une entite, super-classes comprises (schema.org et ontologie),
+# en suivant les liens owl:sameAs. Changer l'URI dans VALUES.
+PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT DISTINCT ?class
+WHERE {
+    VALUES ?entity { <http://localhost:8080/resource/Up!_(song)> }
+    ?entity (owl:sameAs|^owl:sameAs)*/rdf:type/rdfs:subClassOf* ?class .
+}
+ORDER BY ?class

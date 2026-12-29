@@ -1,0 +1,2912 @@
+PREFIX fibo-fnd-plc-adr: <https://spec.edmcouncil.org/fibo/ontology/FND/Places/Addresses/>
+PREFIX fibo-be-nfp-nfp: <https://spec.edmcouncil.org/fibo/ontology/BE/NotForProfitOrganizations/NotForProfitOrganizations/>
+PREFIX sarif: <http://sarif.info/>
+PREFIX owl: <http://www.w3.org/2002/07/owl#>
+PREFIX fibo-pay-ps-ps: <https://spec.edmcouncil.org/fibo/ontology/PAY/PaymentServices/PaymentServices/>
+PREFIX fibo-fnd-acc-cur: <https://spec.edmcouncil.org/fibo/ontology/FND/Accounting/CurrencyAmount/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX hydra: <http://www.w3.org/ns/hydra/core#>
+PREFIX fibo-fbc-pas-fpas: <https://spec.edmcouncil.org/fibo/ontology/FBC/ProductsAndServices/FinancialProductsAndServices/>
+PREFIX fibo-fnd-pty-pty: <https://spec.edmcouncil.org/fibo/ontology/FND/Parties/Parties/>
+PREFIX cmns-loc: <https://www.omg.org/spec/Commons/Locations/>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+PREFIX res: <http://localhost:8080/resource/>
+PREFIX cmns-dt: <https://www.omg.org/spec/Commons/DatesAndTimes/>
+PREFIX mo: <http://purl.org/ontology/mo/>
+PREFIX eli: <http://data.europa.eu/eli/ontology#>
+PREFIX void: <http://rdfs.org/ns/void#>
+PREFIX fibo-fnd-dt-oc: <https://spec.edmcouncil.org/fibo/ontology/FND/DatesAndTimes/Occurrences/>
+PREFIX snomed: <http://purl.bioontology.org/ontology/SNOMEDCT/>
+PREFIX vcard: <http://www.w3.org/2006/vcard/ns#>
+PREFIX fibo-be-oac-cctl: <https://spec.edmcouncil.org/fibo/ontology/BE/OwnershipAndControl/CorporateControl/>
+PREFIX fibo-fnd-arr-doc: <https://spec.edmcouncil.org/fibo/ontology/FND/Arrangements/Documents/>
+PREFIX cmns-id: <https://www.omg.org/spec/Commons/Identifiers/>
+PREFIX fibo-fnd-plc-loc: <https://spec.edmcouncil.org/fibo/ontology/FND/Places/Locations/>
+PREFIX cmns-cls: <https://www.omg.org/spec/Commons/Classifiers/>
+PREFIX page: <http://localhost:8080/page/>
+PREFIX fibo-fbc-dae-dbt: <https://spec.edmcouncil.org/fibo/ontology/FBC/DebtAndEquities/Debt/>
+PREFIX schema: <https://schema.org/>
+PREFIX fibo-fnd-rel-rel: <https://spec.edmcouncil.org/fibo/ontology/FND/Relations/Relations/>
+PREFIX gs1: <https://ref.gs1.org/voc/>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX og: <http://ogp.me/ns#>
+PREFIX cmns-col: <https://www.omg.org/spec/Commons/Collections/>
+PREFIX fibo-fnd-agr-ctr: <https://spec.edmcouncil.org/fibo/ontology/FND/Agreements/Contracts/>
+PREFIX fibo-be-le-lp: <https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/LegalPersons/>
+PREFIX dcat: <http://www.w3.org/ns/dcat#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX lrmoo: <http://iflastandards.info/ns/lrm/lrmoo/>
+PREFIX sw: <http://localhost:8080/ontology/>
+PREFIX fibo-fnd-org-org: <https://spec.edmcouncil.org/fibo/ontology/FND/Organizations/Organizations/>
+PREFIX cmns-txt: <https://www.omg.org/spec/Commons/Text/>
+PREFIX unece: <http://unece.org/vocab#>
+PREFIX cmns-ge: <https://www.omg.org/spec/Commons/GeopoliticalEntities/>
+PREFIX cmns-q: <https://www.omg.org/spec/Commons/Quantities/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX fibo-be-le-cb: <https://spec.edmcouncil.org/fibo/ontology/BE/LegalEntities/CorporateBodies/>
+PREFIX dctype: <http://purl.org/dc/dcmitype/>
+PREFIX bibo: <http://purl.org/ontology/bibo/>
+PREFIX lcc-cr: <https://www.omg.org/spec/LCC/Countries/CountryRepresentation/>
+PREFIX fibo-be-corp-corp: <https://spec.edmcouncil.org/fibo/ontology/BE/Corporations/Corporations/>
+PREFIX fibo-fnd-pas-pas: <https://spec.edmcouncil.org/fibo/ontology/FND/ProductsAndServices/ProductsAndServices/>
+PREFIX gleif-L1: <https://www.gleif.org/ontology/L1/>
+
+res:Northern_Town  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/genre/Folk>
+        rdf:type  schema:Intangible;
+        rdf:type  schema:Thing .
+
+page:Billy_Currington
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Epic  rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/genre/Christmas>
+        rdf:type  schema:Intangible;
+        rdf:type  schema:Thing .
+
+res:Buena_Vista  rdf:type  schema:Thing .
+
+res:Zachary_Dawes  rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/I_Ain't_No_Quitter>
+        rdf:type       schema:MusicRecording;
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain;
+        schema:author  res:Mutt_Lange .
+
+res:Castle  rdf:type  schema:Thing .
+
+<http://localhost:8080/page/Home_Ain't_Where_His_Heart_Is_(Anymore)>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Toby_Sebastian  rdf:type  schema:Thing .
+
+res:Masterfonics  rdf:type  schema:Place;
+        rdf:type  schema:Thing .
+
+res:Denise_Rich  rdf:type  schema:Thing .
+
+page:Still_Under_The_Weather
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Up!_Live_in_Chicago>
+        rdf:type  schema:MusicAlbum;
+        rdf:type  schema:MusicPlaylist;
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+page:Best_Friend  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/I'd_Be_Loving_Me>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+page:Northern_Town  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/page/If_You_Wanna_Touch_Her,_Ask!>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Sound_Barries  rdf:type  schema:Place;
+        rdf:type  schema:Thing .
+
+res:Adam_Messinger  rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Las_Vegas,_Nevada,_U.S.>
+        rdf:type  schema:Thing .
+
+res:Today_Is_Your_Day
+        rdf:type       schema:MusicRecording;
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain .
+
+<http://localhost:8080/page/I_Won't_Leave_You_Lonely!>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/genre/Funk_metal>
+        rdf:type  schema:Intangible;
+        rdf:type  schema:Thing .
+
+res:Mark_Ralph  rdf:type  schema:Thing .
+
+res:Catherine_Shepherd
+        rdf:type  schema:Thing .
+
+res:Nashville  rdf:type  schema:Thing .
+
+res:New_Love  rdf:type  schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain .
+
+res:Now_Tour  rdf:type  schema:EventSeries;
+        rdf:type  schema:Event;
+        rdf:type  schema:Series;
+        rdf:type  schema:Thing;
+        rdf:type  schema:Intangible .
+
+<http://localhost:8080/page/Honey,_I'm_Home>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/genre/Jazz>
+        rdf:type  schema:Intangible;
+        rdf:type  schema:Thing .
+
+res:Alexandra_Klim  rdf:type  schema:Thing .
+
+page:Beauty_And_The_Beast:_A_30th_Celebration
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:The_Woman_In_Me  rdf:type  schema:Thing .
+
+res:Anupama_Audio_Visuals
+        rdf:type  schema:Place;
+        rdf:type  schema:Thing .
+
+res:RCA  rdf:type  schema:Thing .
+
+res:Interscope  rdf:type  schema:Thing .
+
+res:Tommy_Dodson  rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/I'm_Jealous>
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Mutt_Lange;
+        schema:author  res:Shania_Twain .
+
+res:Europe  rdf:type  schema:Thing .
+
+res:Erwin_Brothers_Entertainment
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/genre/Dance-pop>
+        rdf:type  schema:Intangible;
+        rdf:type  schema:Thing .
+
+res:Kevin_Downes_Productions
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/I_Ain't_Goin'_Down>
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain;
+        schema:author  res:Mutt_Lange .
+
+page:Right_Time  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/You_Can't_Buy_Love>
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Jacquire_King;
+        schema:author  res:Shania_Twain .
+
+<http://localhost:8080/page/(Wanna_Get_To_Know_You)_That_Good!>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Mercury_Nashville
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/page/Thank_You_Baby!_(For_Makin'_Someday_Come_So_Soon)>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Sven  rdf:type  schema:Place;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/page/That_Don't_Impress_Me_Much>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Armory_Films  rdf:type  schema:Thing .
+
+res:Harry_Hinde  rdf:type  schema:Thing .
+
+page:God_Bless_The_Child
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/genre/R&b>
+        rdf:type  schema:Intangible;
+        rdf:type  schema:Thing .
+
+res:Peter_Mensch  rdf:type  schema:Thing .
+
+res:Concord  rdf:type  schema:Thing .
+
+res:Martin_Short  rdf:type  schema:Thing .
+
+res:Baron  rdf:type  schema:Thing .
+
+res:Arista  rdf:type  schema:Thing .
+
+res:Firerose  rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/genre/Rock>
+        rdf:type  schema:Intangible;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/page/I_Ain't_Gonna_Eat_Out_My_Heart_Anymore>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/page/Is_There_Life_After_Love%3F>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Gitty  rdf:type  schema:Thing .
+
+res:Word  rdf:type  schema:Thing .
+
+<http://localhost:8080/page/The_Woman_In_Me_(Needs_The_Man_In_You)>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Got_A_Hold_On_Me  rdf:type  schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Rachel_Newman .
+
+page:Come_On_Over_Tour
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Battery_Studios  rdf:type  schema:Place;
+        rdf:type  schema:Thing .
+
+page:Juanita  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Gary_Sinise  rdf:type  schema:Thing .
+
+page:Queen_Of_Me  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/page/I'd_Be_Loving_Me>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Republic_Records  rdf:type  schema:Thing .
+
+res:From_This_Moment_On
+        rdf:type       schema:MusicRecording;
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Mutt_Lange;
+        schema:author  res:Shania_Twain .
+
+<http://localhost:8080/resource/Up!_(song)>
+        rdf:type       schema:MusicRecording;
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain;
+        schema:author  res:Mutt_Lange .
+
+<http://localhost:8080/page/We_Got_Something_They_Don't>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/It's_Alright>
+        rdf:type       schema:MusicRecording;
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Larry_Graham .
+
+res:Sticky_Studios  rdf:type  schema:Place;
+        rdf:type  schema:Thing .
+
+res:Jack_Gosling  rdf:type  schema:Thing .
+
+res:BMI  rdf:type  schema:Thing .
+
+page:Poor_Me  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/page/I'm_Holdin'_On_To_Love_(To_Save_My_Life)>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Tyler_Joseph  rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/genre/Lebanese_pop>
+        rdf:type  schema:Intangible;
+        rdf:type  schema:Thing .
+
+res:Mike_Reid  rdf:type  schema:Thing .
+
+res:Fred_Mollin  rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Electric_Somewhere_Co.>
+        rdf:type  schema:Thing .
+
+res:Club_Ralph  rdf:type  schema:Place;
+        rdf:type  schema:Thing .
+
+res:Erwin_brothers  rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/All_Fired_Up,_No_Place_To_Go>
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Paul_Sabu;
+        schema:author  res:Shania_Twain .
+
+<http://localhost:8080/resource/Ain't_No_Particular_Way>
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain;
+        schema:author  res:Mutt_Lange .
+
+<http://localhost:8080/resource/Seminole,_Texas,_U.S.>
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/genre/Southern_soul>
+        rdf:type  schema:Intangible;
+        rdf:type  schema:Thing .
+
+res:Hate_That_Way  rdf:type  schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Tyler_Carter;
+        schema:author  res:Gianna_Taylor;
+        schema:author  res:Eja_Lange;
+        schema:author  res:Shania_Twain;
+        schema:author  res:Dru_DeCaro .
+
+res:Sam_Hogin  rdf:type  schema:Thing .
+
+page:The_Milk_Carton_Kids
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/genre/Christmas_pop>
+        rdf:type  schema:Intangible;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/I'm_Alright>
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain .
+
+res:Home_Now  rdf:type  schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain .
+
+page:Anne-Marie  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Ray_Parker_Jr.>
+        rdf:type  schema:Thing .
+
+res:Dance_With_The_One_That_Brought_You
+        rdf:type       schema:MusicRecording;
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Gretchen_Peters;
+        schema:author  res:Sam_Hogin .
+
+<http://localhost:8080/resource/I_Won't_Leave_You_Lonely!>
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain;
+        schema:author  res:Mutt_Lange .
+
+page:VH1_Divas  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+page:Norro_Wilson  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/page/Come_On_Over_(album)>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/page/Ka-Ching!>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/I'm_Gonna_Getcha_Good!>
+        rdf:type       schema:MusicRecording;
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Mutt_Lange;
+        schema:author  res:Shania_Twain .
+
+res:When  rdf:type     schema:MusicRecording;
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Mutt_Lange;
+        schema:author  res:Shania_Twain .
+
+<http://localhost:8080/resource/Nah!>
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain;
+        schema:author  res:Mutt_Lange .
+
+<http://localhost:8080/resource/Scottsville,_Kentucky,_U.S.>
+        rdf:type  schema:Thing .
+
+res:Lionsgate  rdf:type  schema:Thing .
+
+page:Still_The_One:_Live_From_Vegas
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Republic_Studios  rdf:type  schema:Place;
+        rdf:type  schema:Thing .
+
+res:Done_and_Dusted  rdf:type  schema:Thing .
+
+page:Hate_That_Way  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+page:Rhythm_Made_Me_Do_It
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Windmill_Lane_Studios
+        rdf:type  schema:Place;
+        rdf:type  schema:Thing .
+
+res:PolyGram  rdf:type  schema:Thing .
+
+<http://localhost:8080/page/Up!_(song)>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+page:Got_A_Hold_On_Me
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Gretchen_Peters  rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Thank_You_Baby!_(For_Makin'_Someday_Come_So_Soon)>
+        rdf:type       schema:MusicRecording;
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Mutt_Lange;
+        schema:author  res:Shania_Twain .
+
+res:Best_Friend  rdf:type  schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain .
+
+res:Javelina  rdf:type  schema:Place;
+        rdf:type  schema:Thing .
+
+res:Sophia_Ali  rdf:type  schema:Thing .
+
+res:Josh_Homme  rdf:type  schema:Thing .
+
+<http://localhost:8080/page/Let's_Go!_(residency)>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Ronnie_Wood  rdf:type  schema:Thing .
+
+page:Orville_Peck  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Tish_Finley  rdf:type  schema:Thing .
+
+page:White_Christmas  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Josh_Groban  rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Is_There_Life_After_Love%3F>
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Mutt_Lange;
+        schema:author  res:Shania_Twain .
+
+<http://localhost:8080/resource/genre/Punk_rock>
+        rdf:type  schema:Intangible;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/page/Where_Do_You_Think_You're_Going>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Trading_Paint  schema:contributor  <http://localhost:8080/resource/Jos%C3%A9_David_Montero>;
+        rdf:type            schema:CreativeWork;
+        rdf:type            schema:Thing .
+
+res:Bryan_White  rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Michael_Bubl%C3%A9>
+        rdf:type  schema:Thing .
+
+res:Zappos_Theater  rdf:type  schema:Thing .
+
+page:Dirty_Rosie  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Mark_Crew  rdf:type  schema:Thing .
+
+res:What_Made_You_Say_That
+        rdf:type       schema:MusicRecording;
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Tony_Haselden;
+        schema:author  <http://localhost:8080/resource/Stan_Munsey,_Jr.> .
+
+<http://localhost:8080/resource/Nashville,_Tennessee>
+        rdf:type  schema:Thing .
+
+res:Andrea_Iervolino  rdf:type  schema:Thing .
+
+res:Black_River  rdf:type  schema:Thing .
+
+res:Margot_Hand  rdf:type  schema:Thing .
+
+page:For_The_Love_Of_Him
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/genre/Hi-nrg>
+        rdf:type  schema:Intangible;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/We_Got_Something_They_Don't>
+        rdf:type       schema:MusicRecording;
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain .
+
+<http://localhost:8080/resource/genre/World>
+        rdf:type  schema:Intangible;
+        rdf:type  schema:Thing .
+
+res:Beth_McCarthy-Miller
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/I'm_Not_In_The_Mood_(To_Say_No)>
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain;
+        schema:author  res:Mutt_Lange .
+
+res:Juanita  rdf:type  schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Mutt_Lange;
+        schema:author  res:Shania_Twain .
+
+<http://localhost:8080/resource/The_Colosseum_at_Caesars_Palace,_Las_Vegas,_Nevada>
+        rdf:type  schema:Thing .
+
+res:The_Hardest_Stone
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Mark_Ralph;
+        schema:author  res:Tyler_Joseph;
+        schema:author  res:Paul_Meany;
+        schema:author  res:Shania_Twain .
+
+res:Karzan_Kader  rdf:type  schema:Thing .
+
+res:Half_Breed  rdf:type  schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Mary_Dean;
+        schema:author  res:Al_Capps .
+
+<http://localhost:8080/resource/genre/Country>
+        rdf:type  schema:Intangible;
+        rdf:type  schema:Thing .
+
+res:Crime_Of_The_Century
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Richard_Fagan;
+        schema:author  res:Ralph_Murphy .
+
+res:Silvio_Muraglia  rdf:type  schema:Thing .
+
+page:Rock_This_Country_Tour
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/genre/Alternative_rock>
+        rdf:type  schema:Intangible;
+        rdf:type  schema:Thing .
+
+page:There_Goes_The_Neighborhood
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Faded_Blue_Jeans  rdf:type  schema:CreativeWork;
+        rdf:type            schema:Thing;
+        schema:contributor  res:Josh_Homme;
+        schema:author       res:Shania_Twain;
+        schema:author       res:Josh_Homme .
+
+res:Fantasy  rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Fr%C3%A9d%C3%A9ric_Thi%C3%A9baud>
+        rdf:type  schema:Thing .
+
+res:Hank_Beach  rdf:type  schema:Thing .
+
+res:Hamish_Hamilton  rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Come_On_Over_(song)>
+        rdf:type       schema:MusicRecording;
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain;
+        schema:author  res:Mutt_Lange .
+
+page:Today_Is_Your_Day
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Santa_Baby  schema:contributor  res:Shania_Twain;
+        schema:contributor  res:Sabrina_Carpenter;
+        rdf:type            schema:CreativeWork;
+        rdf:type            schema:Thing;
+        schema:author       res:Shania_Twain;
+        schema:author       res:Sabrina_Carpenter .
+
+res:Number_One  rdf:type  schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Mark_Ralph;
+        schema:author  res:Eja_Lange;
+        schema:author  res:Shania_Twain .
+
+res:Rockstars  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Mufulira,_Northern_Rhodesia>
+        rdf:type  schema:Thing .
+
+res:Queen_Of_Me  rdf:type  schema:Thing .
+
+res:Masterfonics_Tracking_Room
+        rdf:type  schema:Place;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/genre/Electropop>
+        rdf:type  schema:Intangible;
+        rdf:type  schema:Thing .
+
+res:Richard_Fagan  rdf:type  schema:Thing .
+
+page:Hole_In_The_Bottle
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Any_Man_Of_Mine  rdf:type  schema:MusicRecording;
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Mutt_Lange;
+        schema:author  res:Shania_Twain .
+
+res:Music_Mill  rdf:type  schema:Place;
+        rdf:type  schema:Thing .
+
+page:Bone_Dry  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Island  rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Whatever_You_Do!_Don't!>
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain;
+        schema:author  res:Mutt_Lange .
+
+res:Mark_McGarth  rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/You're_Still_The_One>
+        rdf:type       schema:MusicRecording;
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain;
+        schema:author  res:Mutt_Lange .
+
+res:Down_The_Middle  rdf:type  schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain .
+
+res:Victor_Reyes  rdf:type  schema:Thing .
+
+res:Rita_Maye_Bland  rdf:type  schema:Thing .
+
+res:Wanted_Man  rdf:type  schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain .
+
+res:Curb  rdf:type  schema:Thing .
+
+res:Serenity_West_Recording
+        rdf:type  schema:Place;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/genre/Pop_rock>
+        rdf:type  schema:Intangible;
+        rdf:type  schema:Thing .
+
+res:Come_On_Over  rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/If_You_Wanna_Touch_Her,_Ask!>
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Mutt_Lange;
+        schema:author  res:Shania_Twain .
+
+res:Compass_Point_Studios
+        rdf:type  schema:Place;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/genre/Hip_hop>
+        rdf:type  schema:Intangible;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/It_Only_Hurts_When_I'm_Breathing>
+        rdf:type       schema:MusicRecording;
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain;
+        schema:author  res:Mutt_Lange .
+
+page:Shania_Twain_Wiki
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Tammy_Hyler  rdf:type  schema:Thing .
+
+page:Not_Just_A_Girl  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Walt_Disney_Television_Alternative
+        rdf:type  schema:Thing .
+
+res:Shania_Twain  rdf:type  schema:Thing .
+
+res:Thirty_Tigers  rdf:type  schema:Thing .
+
+res:Because_Of_You  rdf:type  schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Jake_Gosling;
+        schema:author  res:Shania_Twain .
+
+<http://localhost:8080/resource/Not_Just_A_Girl_(The_Highlights)>
+        rdf:type  schema:MusicAlbum;
+        rdf:type  schema:MusicPlaylist;
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+page:Tanya_Tucker  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Love_Gets_Me_Every_Time
+        rdf:type       schema:MusicRecording;
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain;
+        schema:author  res:Mutt_Lange .
+
+page:Shania_Twain:_Live
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Steven_Goldmann  rdf:type  schema:Thing .
+
+res:Emerald_Sound  rdf:type  schema:Place;
+        rdf:type  schema:Thing .
+
+res:Warner_Music  rdf:type  schema:Thing .
+
+page:The_Heart_Is_Blind
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:David_Paich  rdf:type  schema:Thing .
+
+res:United_States  rdf:type  schema:Thing .
+
+res:Atlantic  rdf:type  schema:Thing .
+
+res:ShaniaTwainVEVO  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/page/Not_Just_A_Girl_(The_Highlights)>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Sound_Stage  rdf:type  schema:Place;
+        rdf:type  schema:Thing .
+
+res:Timothy_Simons  rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/genre/Gospel>
+        rdf:type  schema:Intangible;
+        rdf:type  schema:Thing .
+
+res:Forget_Me  rdf:type  schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Stephony_Smith .
+
+page:Take_It_To_The_River
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Hillary_Lindsey  rdf:type  schema:Thing .
+
+res:Simon_Felice  rdf:type  schema:Thing .
+
+res:Soldier  rdf:type  schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain .
+
+res:There_Goes_The_Neighborhood
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Bill_C._Graham;
+        schema:author  res:Alan_Laney;
+        schema:author  res:Tommy_Dodson .
+
+res:Michael_White  rdf:type  schema:Thing .
+
+<http://localhost:8080/page/In_My_Car_(I'll_Be_The_Driver)>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Shania_Twain_(album)>
+        schema:track  res:When_He_Leaves_You;
+        schema:track  res:Still_Under_The_Weather;
+        schema:track  res:There_Goes_The_Neighborhood;
+        schema:track  res:Forget_Me;
+        schema:track  res:You_Lay_A_Whole_Lot_A_Love_On_Me;
+        rdf:type      schema:Thing;
+        rdf:type      schema:CreativeWork;
+        schema:track  res:Got_A_Hold_On_Me;
+        rdf:type      schema:MusicPlaylist;
+        schema:track  res:Dance_With_The_One_That_Brought_You;
+        rdf:type      schema:MusicAlbum;
+        schema:track  res:Crime_Of_The_Century;
+        schema:track  <http://localhost:8080/resource/God_Ain't_Gonna_Getcha_For_That>;
+        schema:track  res:What_Made_You_Say_That .
+
+<http://localhost:8080/resource/genre/Dance_pop>
+        rdf:type  schema:Intangible;
+        rdf:type  schema:Thing .
+
+res:Come_On_Over_-_All_The_Hits
+        rdf:type  schema:EventSeries;
+        rdf:type  schema:Event;
+        rdf:type  schema:Series;
+        rdf:type  schema:Thing;
+        rdf:type  schema:Intangible .
+
+res:Who_Do_You_Love  rdf:type  schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain;
+        schema:author  res:The_Milk_Carton_Kids .
+
+<http://localhost:8080/page/I'm_Gonna_Getcha_Good!>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Keefus_Ciancia  rdf:type  schema:Thing .
+
+page:The_War_And_Treaty
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+page:Wanted_Man  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+page:I_Still_Believe  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Let's_Kiss_And_Make_Up>
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain .
+
+page:Lost_My_Heart  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Sabrina_Carpenter
+        rdf:type  schema:Thing .
+
+res:Dirty_Rosie  rdf:type  schema:MusicRecording;
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain .
+
+res:Brother_Clyde  rdf:type  schema:PerformingGroup;
+        rdf:type  schema:Organization;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Queen_Of_Me_(album)>
+        rdf:type      schema:Thing;
+        rdf:type      schema:CreativeWork;
+        schema:track  res:Brand_New;
+        schema:track  res:On_Three;
+        schema:track  res:Last_Day_Of_Summer;
+        schema:track  <http://localhost:8080/resource/Inhale/Exhale_Air>;
+        schema:track  res:Best_Friend;
+        schema:track  res:Bone_Dry;
+        schema:track  res:Not_Just_A_Girl;
+        schema:track  res:Number_One;
+        rdf:type      schema:MusicPlaylist;
+        schema:track  res:Got_It_Good;
+        schema:track  <http://localhost:8080/resource/Done_&_Dusted>;
+        schema:track  <http://localhost:8080/resource/Giddy_Up!>;
+        schema:track  res:Pretty_Liar;
+        schema:track  res:The_Hardest_Stone;
+        rdf:type      schema:MusicAlbum;
+        schema:track  res:Waking_Up_Dreaming;
+        schema:track  <http://localhost:8080/resource/Queen_Of_Me_(song)>;
+        schema:track  res:Wanted_Man .
+
+page:Whose_Bed_Have_Your_Boots_Been_Under
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Flatwoods,_Kentucky,_U.S.>
+        rdf:type  schema:Thing .
+
+res:John_Derek  rdf:type  schema:Thing .
+
+res:Timothy_White  rdf:type  schema:Thing .
+
+res:Asylum  rdf:type  schema:Thing .
+
+res:Paul_Janz  rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Warner_Bros.>
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/page/I_Ain't_No_Quitter>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Forever_And_For_Always
+        rdf:type       schema:MusicRecording;
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Mutt_Lange;
+        schema:author  res:Shania_Twain .
+
+page:On_Three  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Gay_Rosenthal_Productions
+        rdf:type  schema:Thing .
+
+page:The_Platinum_Collection
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:God_Bless_The_Child
+        rdf:type       schema:MusicRecording;
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Mutt_Lange;
+        schema:author  res:Shania_Twain .
+
+res:Kate_Mara  rdf:type  schema:Thing .
+
+res:Low_Country_Sound
+        rdf:type  schema:Thing .
+
+page:Hate_To_Love  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:The_Complete_Limelight_Sessions
+        schema:track  res:Bite_My_Lip;
+        schema:track  res:Rhythm_Made_Me_Do_It;
+        rdf:type      schema:MusicAlbum;
+        schema:track  <http://localhost:8080/resource/Don't_Give_Me_That_(Once_Over)>;
+        rdf:type      schema:Thing;
+        schema:track  res:Hate_To_Love;
+        schema:track  <http://localhost:8080/resource/It's_Alright>;
+        schema:track  <http://localhost:8080/resource/All_Fired_Up,_No_Place_To_Go>;
+        rdf:type      schema:MusicPlaylist;
+        schema:track  res:Send_It_With_Love;
+        schema:track  res:Wild_And_Wicked;
+        schema:track  res:The_Heart_Is_Blind;
+        schema:track  res:Luv_Eyes;
+        schema:track  <http://localhost:8080/resource/I_Ain't_Gonna_Eat_Out_My_Heart_Anymore>;
+        schema:track  res:Two_Hearts_One_Love;
+        rdf:type      schema:CreativeWork;
+        schema:track  res:For_The_Love_Of_Him;
+        schema:track  res:Love;
+        schema:track  res:Lost_My_Heart;
+        schema:track  res:Half_Breed .
+
+<http://localhost:8080/page/I'm_Jealous>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/page/Up!_Live_in_Chicago>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/The_Woman_In_Me_(album)>
+        schema:track  res:Whose_Bed_Have_Your_Boots_Been_Under;
+        schema:track  res:God_Bless_The_Child;
+        schema:track  res:Any_Man_Of_Mine;
+        schema:track  res:No_One_Needs_To_Know;
+        rdf:type      schema:MusicPlaylist;
+        schema:track  <http://localhost:8080/resource/Home_Ain't_Where_His_Heart_Is_(Anymore)>;
+        schema:track  <http://localhost:8080/resource/Is_There_Life_After_Love%3F>;
+        rdf:type      schema:MusicAlbum;
+        schema:track  <http://localhost:8080/resource/(If_You're_Not_In_It_for_Love)_I'm_Outta_Here!>;
+        schema:track  res:You_Win_My_Love;
+        schema:track  <http://localhost:8080/resource/The_Woman_In_Me_(Needs_The_Man_In_You)>;
+        schema:track  <http://localhost:8080/resource/If_It_Don't_Take_Two>;
+        schema:track  res:Leaving_Is_The_Only_Way_Out;
+        rdf:type      schema:CreativeWork;
+        rdf:type      schema:Thing;
+        schema:track  res:Raining_On_Our_Love .
+
+page:Mutt_Lange  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Nathan_Chapman  rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Don't_Be_Stupid_(You_Know_I_Love_You)>
+        rdf:type       schema:MusicRecording;
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain;
+        schema:author  res:Mutt_Lange .
+
+<http://localhost:8080/page/Up!_Close_and_Personal>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Christopher_Lemole
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Major_Tom's>
+        rdf:type  schema:Thing .
+
+res:Lori_Burton  rdf:type  schema:Thing .
+
+res:Greatest_Hits  rdf:type  schema:MusicAlbum;
+        rdf:type      schema:MusicPlaylist;
+        rdf:type      schema:CreativeWork;
+        rdf:type      schema:Thing;
+        schema:track  <http://localhost:8080/resource/I_Ain't_No_Quitter>;
+        schema:track  res:Party_For_Two;
+        schema:track  <http://localhost:8080/resource/Don't!> .
+
+res:Stevie_Vann  rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Little_Miss_Twain_(song)>
+        schema:contributor  res:Tanya_Tucker;
+        rdf:type            schema:MusicRecording;
+        rdf:type            schema:CreativeWork;
+        rdf:type            schema:Thing;
+        schema:author       res:Tanya_Tucker;
+        schema:author       res:Shania_Twain .
+
+<http://localhost:8080/resource/Up!>
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/(If_You're_Not_In_It_for_Love)_I'm_Outta_Here!>
+        rdf:type       schema:MusicRecording;
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain;
+        schema:author  res:Mutt_Lange .
+
+<http://localhost:8080/resource/Done_&_Dusted>
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain .
+
+page:Come_On_Over  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Christmas  rdf:type  schema:MusicPlaylist;
+        rdf:type      schema:CreativeWork;
+        rdf:type      schema:Thing;
+        schema:track  res:White_Christmas .
+
+res:Unhealthy  schema:contributor  res:Shania_Twain;
+        schema:contributor  res:Anne-Marie;
+        rdf:type            schema:MusicRecording;
+        rdf:type            schema:CreativeWork;
+        rdf:type            schema:Thing;
+        schema:author       res:Anne-Marie;
+        schema:author       res:Castle;
+        schema:author       res:Riley_McDonough;
+        schema:author       res:Connor_McDonough .
+
+res:Wayne_Hector  rdf:type  schema:Thing .
+
+res:Dylan_Sanford  rdf:type  schema:Thing .
+
+<http://localhost:8080/page/Whatever_You_Do!_Don't!>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Morgan_Evans  rdf:type  schema:Thing .
+
+res:Eren_Cannata  rdf:type  schema:Thing .
+
+res:Waking_Up_Dreaming
+        rdf:type       schema:MusicRecording;
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Jessica_Agombar;
+        schema:author  res:David_Stewart;
+        schema:author  res:Shania_Twain .
+
+page:Luv_Eyes  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+page:Sam_Hogin  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+page:More_Fun  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+page:Shania_Twain  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Bruceton,_Tennessee,_United_States>
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Surrey,_United_Kingdom>
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/page/Who's_Gonna_Be_Your_Girl>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/genre/Adult_contemporary>
+        rdf:type  schema:Intangible;
+        rdf:type  schema:Thing .
+
+page:All_In_All  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Quit_My_Life  rdf:type  schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain .
+
+<http://localhost:8080/resource/genre/Dance>
+        rdf:type  schema:Intangible;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/page/I_Ain't_Goin'_Down>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/page/You_Can't_Buy_Love>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:White_Christmas  schema:contributor  <http://localhost:8080/resource/Michael_Bubl%C3%A9>;
+        rdf:type            schema:MusicRecording;
+        rdf:type            schema:CreativeWork;
+        rdf:type            schema:Thing;
+        schema:author       res:Irving_Berlin .
+
+res:Capitol  rdf:type  schema:Thing .
+
+res:143_Records  rdf:type  schema:Thing .
+
+page:The_Hardest_Stone
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Shania_Twain_(channel)>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Where_Do_You_Think_You're_Going>
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain .
+
+<http://localhost:8080/resource/genre/Americana>
+        rdf:type  schema:Intangible;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/page/C'est_la_vie>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/page/I'm_Not_In_The_Mood_(To_Say_No)>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Nigel_Bluck  rdf:type  schema:Thing .
+
+res:Rachel_Newman  rdf:type  schema:Thing .
+
+res:Mercury_Records  rdf:type  schema:Thing .
+
+page:Leaving_Is_The_Only_Way_Out
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Austin_Jenkins  rdf:type  schema:Thing .
+
+page:When  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/page/Nah!>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+page:The_Woman_In_Me  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Windsor,_Ontario,_Canada>
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Giddy_Up!>
+        schema:author  res:David_Stewart;
+        schema:author  res:Shania_Twain;
+        rdf:type       schema:MusicRecording;
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Jessica_Agombar;
+        schema:author  res:Samuel_Romans .
+
+res:James_Collett  rdf:type  schema:Thing .
+
+page:From_This_Moment_On
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Bone_Dry  rdf:type  schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Felice;
+        schema:author  res:Baron;
+        schema:author  res:Shania_Twain .
+
+<http://localhost:8080/resource/genre/Baroque_pop>
+        rdf:type  schema:Intangible;
+        rdf:type  schema:Thing .
+
+res:MCA  rdf:type  schema:Thing .
+
+res:Monument  rdf:type  schema:Thing .
+
+res:Gary_Gerani  rdf:type  schema:Thing .
+
+res:Marc_Reiter  rdf:type  schema:Thing .
+
+res:Stan_Meissner  rdf:type  schema:Thing .
+
+res:Blackbird_Studio  rdf:type  schema:Place;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Up!_Tour>
+        rdf:type  schema:EventSeries;
+        rdf:type  schema:Event;
+        rdf:type  schema:Series;
+        rdf:type  schema:Thing;
+        rdf:type  schema:Intangible .
+
+res:Light_Of_My_Life  rdf:type  schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain .
+
+<http://localhost:8080/page/Inhale/Exhale_Air>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+page:Because_Of_You  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/genre/Live>
+        rdf:type  schema:Intangible;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Savannah,_Georgia,_U.S.>
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Alberto_Burgue%C3%B1o>
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/God_Ain't_Gonna_Getcha_For_That>
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Kent_Robbins;
+        schema:author  res:Shania_Twain .
+
+<http://localhost:8080/resource/I'm_Holdin'_On_To_Love_(To_Save_My_Life)>
+        rdf:type       schema:MusicRecording;
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Mutt_Lange;
+        schema:author  res:Shania_Twain .
+
+<http://localhost:8080/page/What_A_Way_To_Wanna_Be!>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Billy_Ray_Cyrus  rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Johannesburg,_South_Africa>
+        rdf:type  schema:Thing .
+
+res:Now  schema:track  res:Soldier;
+        schema:track  <http://localhost:8080/resource/Swingin'_With_My_Eyes_Closed>;
+        rdf:type      schema:MusicAlbum;
+        schema:track  <http://localhost:8080/resource/We_Got_Something_They_Don't>;
+        schema:track  res:Because_Of_You;
+        schema:track  res:Poor_Me;
+        schema:track  <http://localhost:8080/resource/Where_Do_You_Think_You're_Going>;
+        schema:track  <http://localhost:8080/resource/You_Can't_Buy_Love>;
+        schema:track  <http://localhost:8080/resource/Let's_Kiss_And_Make_Up>;
+        schema:track  <http://localhost:8080/resource/I'm_Alright>;
+        schema:track  res:Light_Of_My_Life;
+        rdf:type      schema:MusicPlaylist;
+        rdf:type      schema:CreativeWork;
+        schema:track  <http://localhost:8080/resource/Life's_About_To_Get_Good>;
+        schema:track  res:More_Fun;
+        schema:track  res:Home_Now;
+        schema:track  <http://localhost:8080/resource/Who's_Gonna_Be_Your_Girl>;
+        schema:track  res:Roll_Me_On_The_River;
+        rdf:type      schema:Thing;
+        schema:track  res:All_In_All .
+
+<http://localhost:8080/page/She's_Not_Just_A_Pretty_Face>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/genre/Outlaw_country>
+        rdf:type  schema:Intangible;
+        rdf:type  schema:Thing .
+
+res:Tim_Zajaros  rdf:type  schema:Thing .
+
+res:Stephony_Smith  rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/genre/Eurobeat>
+        rdf:type  schema:Intangible;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/page/Easy's_Waltz>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Norro_Wilson  rdf:type  schema:Thing .
+
+page:Pretty_Liar  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:When_He_Leaves_You
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Mike_Reid;
+        schema:author  res:Kent_Robbins .
+
+res:Kim_Tribble  rdf:type  schema:Thing .
+
+<http://localhost:8080/page/The_Woman_In_Me_(album)>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+page:Bryan_White  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Charley_Randazzo  rdf:type  schema:Thing .
+
+res:Justin_Tranter  rdf:type  schema:Thing .
+
+res:The_Milk_Carton_Kids
+        rdf:type  schema:PerformingGroup;
+        rdf:type  schema:Organization;
+        rdf:type  schema:Thing .
+
+res:Love  rdf:type     schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain;
+        schema:author  res:Paul_Sabu .
+
+res:Tanya_Trotter  schema:memberOf  res:The_War_And_Treaty;
+        rdf:type         schema:Thing .
+
+page:Shania_Twain_videography
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Last_Day_Of_Summer
+        rdf:type       schema:MusicRecording;
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Jack_Savoretti;
+        schema:author  res:Shania_Twain;
+        schema:author  res:Mark_Ralph .
+
+res:LBT_Studios  rdf:type  schema:Place;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/In_My_Car_(I'll_Be_The_Driver)>
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain;
+        schema:author  res:Mutt_Lange .
+
+page:Jake_Gosling  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Palm_Springs,_California,_U.S.>
+        rdf:type  schema:Thing .
+
+res:Cindy_Smith  rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/One_Eyed_Jack's>
+        rdf:type  schema:Place;
+        rdf:type  schema:Thing .
+
+res:Paradox_Studios  rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Come_On_Over_(album)>
+        schema:track  res:Love_Gets_Me_Every_Time;
+        schema:track  <http://localhost:8080/resource/If_You_Wanna_Touch_Her,_Ask!>;
+        schema:track  <http://localhost:8080/resource/I_Won't_Leave_You_Lonely!>;
+        rdf:type      schema:CreativeWork;
+        schema:track  res:When;
+        rdf:type      schema:Thing;
+        schema:track  <http://localhost:8080/resource/Rock_This_Country!>;
+        schema:track  <http://localhost:8080/resource/You're_Still_The_One>;
+        schema:track  <http://localhost:8080/resource/I'm_Holdin'_On_To_Love_(To_Save_My_Life)>;
+        rdf:type      schema:MusicAlbum;
+        schema:track  res:From_This_Moment_On;
+        schema:track  <http://localhost:8080/resource/Honey,_I'm_Home>;
+        schema:track  <http://localhost:8080/resource/That_Don't_Impress_Me_Much>;
+        schema:track  <http://localhost:8080/resource/Whatever_You_Do!_Don't!>;
+        rdf:type      schema:MusicPlaylist;
+        schema:track  <http://localhost:8080/resource/Don't_Be_Stupid_(You_Know_I_Love_You)>;
+        schema:track  <http://localhost:8080/resource/Black_Eyes,_Blue_Tears>;
+        schema:track  <http://localhost:8080/resource/Come_On_Over_(song)>;
+        schema:track  <http://localhost:8080/resource/You've_Got_A_Way>;
+        schema:track  <http://localhost:8080/resource/Man!_I_Feel_Like_A_Woman> .
+
+page:Quit_My_Life  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:No_One_Needs_To_Know
+        rdf:type       schema:MusicRecording;
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Mutt_Lange;
+        schema:author  res:Shania_Twain .
+
+<http://localhost:8080/resource/Ravensdale,_Washington,_U.S.>
+        rdf:type  schema:Thing .
+
+res:Two_Hearts_One_Love
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain;
+        schema:author  res:Paul_Sabu .
+
+res:Kevin_Downes  rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/genre/Reggae>
+        rdf:type  schema:Intangible;
+        rdf:type  schema:Thing .
+
+res:Oprah_Winfrey_Network
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/You've_Got_A_Way>
+        rdf:type       schema:MusicRecording;
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain;
+        schema:author  res:Mutt_Lange .
+
+res:Show_Pony  rdf:type  schema:MusicPlaylist;
+        rdf:type      schema:CreativeWork;
+        rdf:type      schema:Thing;
+        schema:track  res:Legends_Never_Die .
+
+res:Simone_Felice  rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Let's_Go!_(residency)>
+        rdf:type  schema:EventSeries;
+        rdf:type  schema:Event;
+        rdf:type  schema:Series;
+        rdf:type  schema:Thing;
+        rdf:type  schema:Intangible .
+
+<http://localhost:8080/page/You're_Still_The_One>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/page/Shania_Twain/Discography>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Brandi_Carlile  rdf:type  schema:Thing .
+
+res:Paul_Meany  rdf:type  schema:Thing .
+
+res:Ashley_Gorley  rdf:type  schema:Thing .
+
+res:Dan_Book  rdf:type  schema:Thing .
+
+res:Still_Under_The_Weather
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:L.E._White;
+        schema:author  res:Skip_Ewing;
+        schema:author  res:Michael_White .
+
+res:Kent_Robbins  rdf:type  schema:Thing .
+
+res:PH_Live  rdf:type  schema:Thing .
+
+res:Orville_Peck  rdf:type  schema:Thing .
+
+<http://localhost:8080/page/Don't_Give_Me_That_(Once_Over)>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Dru_DeCaro  rdf:type  schema:Thing .
+
+page:Light_Of_My_Life
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Pamela_Sawyer  rdf:type  schema:Thing .
+
+<http://localhost:8080/page/Michael_Bubl%C3%A9>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Stan_Munsey,_Jr.>
+        rdf:type  schema:Thing .
+
+res:You_Win_My_Love  rdf:type  schema:MusicRecording;
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Mutt_Lange;
+        schema:author  res:Shania_Twain .
+
+res:Harold_Shedd  rdf:type  schema:Thing .
+
+res:Roll_Me_On_The_River
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Matthew_Koma;
+        schema:author  res:Shania_Twain;
+        schema:author  res:Ron_Aniello .
+
+res:Bite_My_Lip  rdf:type  schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Paul_Sabu;
+        schema:author  res:Shania_Twain .
+
+res:Saban_FIlm  rdf:type  schema:Thing .
+
+res:Scary_Thing  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Nathan_Parsons  rdf:type  schema:Thing .
+
+res:Whose_Bed_Have_Your_Boots_Been_Under
+        rdf:type       schema:MusicRecording;
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Mutt_Lange;
+        schema:author  res:Shania_Twain .
+
+res:Billy_Currington  rdf:type  schema:Thing .
+
+page:Sabrina_Carpenter
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+page:Raining_On_Our_Love
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Soundstage  rdf:type  schema:Place;
+        rdf:type  schema:Thing .
+
+res:Party_For_Two  rdf:type  schema:MusicRecording;
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain;
+        schema:author  res:Mutt_Lange .
+
+res:Iain_Archer  rdf:type  schema:Thing .
+
+res:Dan_Braun  rdf:type  schema:Thing .
+
+res:Glenn_Gould  rdf:type  schema:Place;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Rock_This_Country!>
+        rdf:type       schema:MusicRecording;
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain;
+        schema:author  res:Mutt_Lange .
+
+res:Legends_Never_Die
+        schema:contributor  res:Orville_Peck;
+        rdf:type            schema:CreativeWork;
+        rdf:type            schema:Thing;
+        schema:author       res:Duncan_Hay_Jennings;
+        schema:author       res:Orville_Peck .
+
+res:Stranger_Things  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Madacy  rdf:type  schema:Thing .
+
+res:Recording_Arts  rdf:type  schema:Place;
+        rdf:type  schema:Thing .
+
+res:Alan_Laney  rdf:type  schema:Thing .
+
+res:Rhonda_Fleming  rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Life's_About_To_Get_Good>
+        rdf:type       schema:MusicRecording;
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain .
+
+<http://localhost:8080/page/Come_On_Over_(song)>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Luv_Eyes  rdf:type  schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain;
+        schema:author  res:Paul_Sabu .
+
+res:More_Fun  rdf:type  schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain .
+
+<http://localhost:8080/page/Little_Miss_Twain_(album)>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/genre/Easy_listening>
+        rdf:type  schema:Intangible;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Don't!>
+        rdf:type       schema:MusicRecording;
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Mutt_Lange;
+        schema:author  res:Shania_Twain .
+
+page:The_Complete_Limelight_Sessions
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+page:Forget_Me  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+page:Party_For_Two  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/page/You've_Got_A_Way>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/genre/Country_pop>
+        rdf:type  schema:Intangible;
+        rdf:type  schema:Thing .
+
+res:Craig_R._Welch  rdf:type  schema:Thing .
+
+res:Jacob_Kasher_Hindlin
+        rdf:type  schema:Thing .
+
+res:Markus_Blunder  rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Waiter!_Bring_Me_Waiter!>
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Mutt_Lange;
+        schema:author  res:Shania_Twain .
+
+res:Joshua_Coleman  rdf:type  schema:Thing .
+
+page:The_Specials  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+page:Little_Miss_Twain
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/genre/Adult>
+        rdf:type  schema:Intangible;
+        rdf:type  schema:Thing .
+
+res:Slowthai  rdf:type  schema:Thing .
+
+res:David_Alan_Grier  rdf:type  schema:Thing .
+
+<http://localhost:8080/page/Life's_About_To_Get_Good>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/page/Up!_(album)>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Ammo  rdf:type  schema:Thing .
+
+res:Right_Time  rdf:type  schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain .
+
+res:Duncan_Hay_Jennings
+        rdf:type  schema:Thing .
+
+res:Pretty_Liar  rdf:type  schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain .
+
+<http://localhost:8080/page/Swingin'_With_My_Eyes_Closed>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Felice  rdf:type  schema:Thing .
+
+<http://localhost:8080/page/Waiter!_Bring_Me_Waiter!>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Raven  rdf:type  schema:Thing .
+
+res:Tanya_Tucker  rdf:type  schema:Thing .
+
+page:Any_Man_Of_Mine  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Sound_Stage_Recording_Studios
+        rdf:type  schema:Place;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/page/Don't_Be_Stupid_(You_Know_I_Love_You)>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/If_It_Don't_Take_Two>
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain;
+        schema:author  res:Mutt_Lange .
+
+<http://localhost:8080/page/Why_Not%3F_with_Shania_Twain>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/H.E.R.>
+        rdf:type  schema:Thing .
+
+res:A.R.P._Track_Productions
+        rdf:type  schema:Place;
+        rdf:type  schema:Thing .
+
+res:When_You_Kiss_Me  rdf:type  schema:MusicRecording;
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Mutt_Lange;
+        schema:author  res:Shania_Twain .
+
+page:We_Just_Met  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+page:Unhealthy  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Hollywood  rdf:type  schema:Thing;
+        rdf:type  schema:Place .
+
+page:Got_It_Good  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+page:Down_The_Middle  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Rock_This_Country_Tour
+        rdf:type  schema:EventSeries;
+        rdf:type  schema:Event;
+        rdf:type  schema:Series;
+        rdf:type  schema:Thing;
+        rdf:type  schema:Intangible .
+
+res:Sean_Penn  rdf:type  schema:Thing .
+
+res:Shania:_The_Queen_Of_Country_Pop
+        rdf:type       schema:MusicAlbum;
+        rdf:type       schema:MusicPlaylist;
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Mutt_Lange;
+        schema:author  res:Shania_Twain .
+
+res:Wild_And_Wicked  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+page:Soldier  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/East_Tilbury,_Essex,_England>
+        rdf:type  schema:Thing .
+
+res:Warner  rdf:type  schema:Thing .
+
+res:Carol_Donovan  rdf:type  schema:Thing .
+
+res:Peter_Teschner  rdf:type  schema:Thing .
+
+page:Shania:_The_Queen_Of_Country_Pop
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Carin_Kingsland  rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Mascot,_Tennessee,_US>
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Little_Miss_Twain_(album)>
+        rdf:type       schema:CreativeWork;
+        schema:track   res:Down_The_Middle;
+        schema:author  res:Eren_Cannata;
+        rdf:type       schema:MusicAlbum;
+        schema:track   <http://localhost:8080/resource/I'd_Be_Loving_Me>;
+        schema:track   <http://localhost:8080/resource/That's_The_Money>;
+        schema:author  res:David_Paich;
+        schema:track   res:Right_Time;
+        schema:track   res:Who_Do_You_Love;
+        schema:track   res:Quit_My_Life;
+        schema:author  res:Tyler_Carter;
+        rdf:type       schema:MusicPlaylist;
+        schema:author  res:Ronnie_Wood;
+        schema:author  res:Shania_Twain;
+        schema:author  res:Bianca_Atterberry;
+        schema:author  res:Jacob_Kasher_Hindlin;
+        schema:track   res:Stranger_Things;
+        rdf:type       schema:Thing;
+        schema:author  <http://localhost:8080/resource/Ray_Parker_Jr.>;
+        schema:track   res:Problematic;
+        schema:track   res:Faded_Blue_Jeans;
+        schema:track   res:Dirty_Rosie;
+        schema:track   res:Hate_That_Way;
+        schema:author  res:Jake_Torrey;
+        schema:author  res:Denise_Rich;
+        schema:track   <http://localhost:8080/resource/Little_Miss_Twain_(song)>;
+        schema:track   res:Northern_Town;
+        schema:track   res:Scary_Thing;
+        schema:track   res:Out_Of_My_Life;
+        schema:track   res:We_Just_Met;
+        schema:track   res:New_Love;
+        schema:author  res:Gianna_Taylor;
+        schema:author  res:Eja_Lange;
+        schema:author  res:Dru_DeCaro;
+        schema:track   res:Rockstars;
+        schema:track   res:Take_It_To_The_River;
+        schema:author  res:Joshua_Coleman .
+
+res:Shania:_Still_The_One
+        rdf:type  schema:EventSeries;
+        rdf:type  schema:Event;
+        rdf:type  schema:Series;
+        rdf:type  schema:Thing;
+        rdf:type  schema:Intangible .
+
+<http://localhost:8080/resource/Queen_Of_Me_(song)>
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain;
+        schema:author  res:Adam_Messinger .
+
+res:Liberty  rdf:type  schema:Thing .
+
+res:Take_It_To_The_River
+        rdf:type            schema:CreativeWork;
+        schema:contributor  <http://localhost:8080/resource/The_War_&_Treaty>;
+        rdf:type            schema:Thing;
+        schema:author       res:Shania_Twain .
+
+<http://localhost:8080/page/God_Ain't_Gonna_Getcha_For_That>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+page:Send_It_With_Love
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Jesse_Frasure  rdf:type  schema:Thing .
+
+page:Brandi_Carlile  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/page/Queen_Of_Me_(album)>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Paul_Boyd  rdf:type  schema:Thing .
+
+res:Larry_Graham  rdf:type  schema:Thing .
+
+page:Josh_Homme  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Anne-Marie  rdf:type  schema:Thing .
+
+<http://localhost:8080/page/Ain't_No_Particular_Way>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/page/(If_You're_Not_In_It_for_Love)_I'm_Outta_Here!>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+page:ShaniaTwainVEVO  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Riley_McDonough  rdf:type  schema:Thing .
+
+res:Samuel_Romans  rdf:type  schema:Thing .
+
+res:Henry_Hinde  rdf:type  schema:Thing .
+
+res:Alex_Freitas  rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Inhale/Exhale_Air>
+        schema:author  res:Mark_Ralph;
+        schema:author  res:Shania_Twain;
+        schema:author  res:Iain_Archer;
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing .
+
+res:Smash  rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/VH!>
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Don't_Give_Me_That_(Once_Over)>
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Fred_Mollin;
+        schema:author  res:Stan_Meissner .
+
+<http://localhost:8080/page/Giddy_Up!>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:GBT  rdf:type  schema:Place;
+        rdf:type  schema:Thing .
+
+res:Hate_To_Love  rdf:type  schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Paul_Sabu;
+        schema:author  res:Shania_Twain .
+
+res:Jack_Savoretti  rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/That_Don't_Impress_Me_Much>
+        schema:author  res:Mutt_Lange;
+        rdf:type       schema:MusicRecording;
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain .
+
+page:Shoes  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+page:Who_Do_You_Love  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Man!_I_Feel_Like_A_Woman>
+        rdf:type       schema:MusicRecording;
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Mutt_Lange;
+        schema:author  res:Shania_Twain .
+
+<http://localhost:8080/page/Up!>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+page:When_You_Kiss_Me
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Bobbi_Martin  rdf:type  schema:Thing .
+
+page:Half_Breed  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Limelight  rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/She's_Not_Just_A_Pretty_Face>
+        rdf:type       schema:MusicRecording;
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Mutt_Lange;
+        schema:author  res:Shania_Twain .
+
+<http://localhost:8080/resource/Honey,_I'm_Home>
+        rdf:type       schema:MusicRecording;
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain;
+        schema:author  res:Mutt_Lange .
+
+page:Problematic  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Elipsis_Capital  rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/genre/Alternative_country>
+        rdf:type  schema:Intangible;
+        rdf:type  schema:Thing .
+
+page:Waking_Up_Dreaming
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+page:Dance_With_The_One_That_Brought_You
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Saguaro_Road  rdf:type  schema:Thing .
+
+page:Faded_Blue_Jeans
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Queen_Of_Me_Tour  rdf:type  schema:EventSeries;
+        rdf:type  schema:Event;
+        rdf:type  schema:Series;
+        rdf:type  schema:Thing;
+        rdf:type  schema:Intangible .
+
+res:Chris_Convy  rdf:type  schema:Thing .
+
+page:Santa_Baby  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+page:Number_One  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Lost_My_Heart  schema:author  res:Paul_Sabu;
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain .
+
+res:Reprise_Records  rdf:type  schema:Thing .
+
+page:No_One_Needs_To_Know
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Black_Eyes,_Blue_Tears>
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Mutt_Lange;
+        schema:author  res:Shania_Twain .
+
+res:Shoes  rdf:type    schema:MusicRecording;
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain;
+        schema:author  res:Tammy_Hyler;
+        schema:author  res:Joie_Scott;
+        schema:author  res:Mutt_Lange;
+        schema:author  res:Kim_Tribble .
+
+<http://localhost:8080/resource/N%C3%BC_Sensae>
+        rdf:type  schema:PerformingGroup;
+        rdf:type  schema:Organization;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/page/Man!_I_Feel_Like_A_Woman>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Jake_Torrey  rdf:type  schema:Thing .
+
+page:Legends_Never_Die
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/genre/Folk_rock>
+        rdf:type  schema:Intangible;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/C'est_la_vie>
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Mutt_Lange;
+        schema:author  res:Shania_Twain .
+
+<http://localhost:8080/resource/Up!_(album)>
+        schema:track  <http://localhost:8080/resource/C'est_la_vie>;
+        rdf:type      schema:MusicAlbum;
+        schema:track  <http://localhost:8080/resource/It_Only_Hurts_When_I'm_Breathing>;
+        schema:track  <http://localhost:8080/resource/I'm_Jealous>;
+        schema:track  <http://localhost:8080/resource/I'm_Gonna_Getcha_Good!>;
+        rdf:type      schema:CreativeWork;
+        schema:track  res:Juanita;
+        schema:track  <http://localhost:8080/resource/I_Ain't_Goin'_Down>;
+        schema:track  <http://localhost:8080/resource/What_A_Way_To_Wanna_Be!>;
+        schema:track  <http://localhost:8080/resource/Nah!>;
+        schema:track  <http://localhost:8080/resource/(Wanna_Get_To_Know_You)_That_Good!>;
+        schema:track  res:When_You_Kiss_Me;
+        schema:track  <http://localhost:8080/resource/Waiter!_Bring_Me_Waiter!>;
+        schema:track  <http://localhost:8080/resource/Ain't_No_Particular_Way>;
+        schema:track  <http://localhost:8080/resource/She's_Not_Just_A_Pretty_Face>;
+        schema:track  <http://localhost:8080/resource/Up!_(song)>;
+        schema:track  <http://localhost:8080/resource/Ka-Ching!>;
+        schema:track  <http://localhost:8080/resource/Thank_You_Baby!_(For_Makin'_Someday_Come_So_Soon)>;
+        schema:track  <http://localhost:8080/resource/I'm_Not_In_The_Mood_(To_Say_No)>;
+        rdf:type      schema:MusicPlaylist;
+        schema:track  <http://localhost:8080/resource/In_My_Car_(I'll_Be_The_Driver)>;
+        schema:track  res:Forever_And_For_Always;
+        rdf:type      schema:Thing .
+
+<http://localhost:8080/resource/(Wanna_Get_To_Know_You)_That_Good!>
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain;
+        schema:author  res:Mutt_Lange .
+
+page:Love  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:The_Colosseum_at_Caesars_Palace
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/page/Don't!>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Reunion_Arena  rdf:type  schema:Thing .
+
+res:Kristopher_Kimlin
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/The_War_&_Treaty>
+        rdf:type  schema:Thing .
+
+res:Al_Mortimer  rdf:type  schema:Thing .
+
+res:Irving_Berlin  rdf:type  schema:Thing .
+
+res:Paul_Sabu  rdf:type  schema:Thing .
+
+page:Roll_Me_On_The_River
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/I_Ain't_Gonna_Eat_Out_My_Heart_Anymore>
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Lori_Burton;
+        schema:author  res:Pamela_Sawyer .
+
+res:Gianna_Taylor  rdf:type  schema:Thing .
+
+res:House_of_Blues_Studios
+        rdf:type  schema:Place;
+        rdf:type  schema:Thing .
+
+res:Fred_Melamed  rdf:type  schema:Thing .
+
+res:Brand_New  rdf:type  schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain .
+
+res:Ralph_Murphy  rdf:type  schema:Thing .
+
+page:Shania:_Still_The_One
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:We_Just_Met  rdf:type  schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain .
+
+<http://localhost:8080/resource/genre/Nu_metal>
+        rdf:type  schema:Intangible;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/The_Woman_In_Me_(Needs_The_Man_In_You)>
+        rdf:type       schema:MusicRecording;
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain;
+        schema:author  res:Mutt_Lange .
+
+res:Matthew_Koma  rdf:type  schema:Thing .
+
+res:David_Foster  rdf:type  schema:Thing .
+
+res:Got_It_Good  rdf:type  schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain;
+        schema:author  res:Mark_Ralph .
+
+res:David_Baron  rdf:type  schema:Thing .
+
+res:RAK_Studios  rdf:type  schema:Place;
+        rdf:type  schema:Thing .
+
+res:Parker_Adams  rdf:type  schema:Thing .
+
+res:AMBI_Media_Group  rdf:type  schema:Thing .
+
+res:Ben_Smallbone  rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Up!_Close_and_Personal>
+        rdf:type  schema:MusicAlbum;
+        rdf:type  schema:MusicPlaylist;
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Unhealthy_(album)>
+        rdf:type      schema:MusicPlaylist;
+        rdf:type      schema:CreativeWork;
+        rdf:type      schema:Thing;
+        schema:track  res:Unhealthy .
+
+page:Now  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Officine_Meccaniche
+        rdf:type  schema:Place;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/genre/Acoustic>
+        rdf:type  schema:Intangible;
+        rdf:type  schema:Thing .
+
+res:Mary_Steenburgen  rdf:type  schema:Thing .
+
+res:Just_a_Pup  rdf:type  schema:Thing .
+
+res:Broken_Bow  rdf:type  schema:Thing .
+
+page:Queen_Of_Me_Tour
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/genre/Country_rock>
+        rdf:type  schema:Intangible;
+        rdf:type  schema:Thing .
+
+res:Dave_Cobb  rdf:type  schema:Thing .
+
+<http://localhost:8080/page/It's_Alright>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:John_Debney  rdf:type  schema:Thing .
+
+res:Raining_On_Our_Love
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain;
+        schema:author  res:Mutt_Lange .
+
+page:What_Made_You_Say_That
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Goldun_Egg  rdf:type  schema:Thing .
+
+res:Mary_Dean  rdf:type  schema:Thing .
+
+page:When_He_Leaves_You
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/genre/Blues>
+        rdf:type  schema:Intangible;
+        rdf:type  schema:Thing .
+
+res:Melissa_Roxburgh  rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Easy's_Waltz>
+        schema:contributor  res:Nigel_Bluck;
+        rdf:type            schema:CreativeWork;
+        rdf:type            schema:Thing .
+
+res:Ron_Aniello  rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/genre/Alternative_metal>
+        rdf:type  schema:Intangible;
+        rdf:type  schema:Thing .
+
+res:Nic_Pizzolatto  rdf:type  schema:Thing .
+
+page:Last_Day_Of_Summer
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Capitol_Nashville
+        rdf:type  schema:Thing .
+
+res:Columbia  rdf:type  schema:Thing .
+
+page:Trading_Paint  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+page:Bite_My_Lip  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Poor_Me  rdf:type  schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain .
+
+res:Michael_Madsen  rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/genre/Power_pop>
+        rdf:type  schema:Intangible;
+        rdf:type  schema:Thing .
+
+res:Luisana_Lopilato  rdf:type  schema:Thing .
+
+page:Come_On_Over_-_All_The_Hits
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+page:Scary_Thing  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/genre/Swing>
+        rdf:type  schema:Intangible;
+        rdf:type  schema:Thing .
+
+res:Jake_Gosling  rdf:type  schema:Thing .
+
+res:The_Platinum_Collection
+        rdf:type  schema:MusicAlbum;
+        rdf:type  schema:MusicPlaylist;
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Little_Miss_Twain
+        rdf:type  schema:Thing .
+
+res:Olga_Anthony  rdf:type  schema:Thing .
+
+res:L.E._White  rdf:type  schema:Thing .
+
+res:Seventeen_Grand_Recording
+        rdf:type  schema:Place;
+        rdf:type  schema:Thing .
+
+page:Two_Hearts_One_Love
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Universal_Music  rdf:type  schema:Thing .
+
+page:Billy_Ray_Cyrus  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Andrew_Erwin  rdf:type  schema:Thing .
+
+res:Out_Of_My_Life  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:You_Lay_A_Whole_Lot_A_Love_On_Me
+        rdf:type       schema:MusicRecording;
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Forest_Borders_II;
+        schema:author  res:Hank_Beach .
+
+res:Australia  rdf:type  schema:Thing .
+
+res:UMeWalt_Disney  rdf:type  schema:Thing .
+
+res:Sub_Pop  rdf:type  schema:Thing .
+
+res:Leo_Trombetta  rdf:type  schema:Thing .
+
+res:Universal_Nashville
+        rdf:type  schema:Thing .
+
+page:You_Lay_A_Whole_Lot_A_Love_On_Me
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+page:Love_Gets_Me_Every_Time
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Hartford,_Connecticut,_U.S.>
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/page/Little_Miss_Twain_(song)>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Problematic  rdf:type  schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain .
+
+res:8_World_Studios  rdf:type  schema:Place;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Swingin'_With_My_Eyes_Closed>
+        rdf:type       schema:MusicRecording;
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain .
+
+<http://localhost:8080/page/Up!_Tour>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:John_Travolta  rdf:type  schema:Thing .
+
+res:Britt_Robertson  rdf:type  schema:Thing .
+
+<http://localhost:8080/page/If_It_Don't_Take_Two>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Jacquire_King  rdf:type  schema:Thing .
+
+<http://localhost:8080/page/Rock_This_Country!>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Why_Not%3F_with_Shania_Twain>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:CreativeWorkSeries;
+        rdf:type  schema:Series;
+        rdf:type  schema:Thing;
+        rdf:type  schema:Intangible .
+
+res:KJ_Apa  rdf:type  schema:Thing .
+
+page:Music_videos  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Vince_Vaughn  rdf:type  schema:Thing .
+
+res:Julia_Juaniz  rdf:type  schema:Thing .
+
+res:Al_Pacino  rdf:type  schema:Thing .
+
+res:Rita_Moreno  rdf:type  schema:Thing .
+
+<http://localhost:8080/page/It_Only_Hurts_When_I'm_Breathing>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Forest_Borders_II
+        rdf:type  schema:Thing .
+
+page:Crime_Of_The_Century
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/page/Shania_Twain/Filmography>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Simon_&_Diamond_Duggal>
+        rdf:type  schema:Thing .
+
+res:Steph_Jones  rdf:type  schema:Thing .
+
+page:You_Win_My_Love  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Home_Ain't_Where_His_Heart_Is_(Anymore)>
+        rdf:type       schema:MusicRecording;
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain;
+        schema:author  res:Mutt_Lange .
+
+res:Simon_Rex  rdf:type  schema:Thing .
+
+res:Mutt_Lange  rdf:type  schema:Thing .
+
+res:Kelsea_Ballerini  rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/That's_The_Money>
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain .
+
+res:For_The_Love_Of_Him
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Bobbi_Martin;
+        schema:author  res:Al_Mortimer .
+
+res:Send_It_With_Love
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Paul_Sabu;
+        schema:author  res:Shania_Twain .
+
+<http://localhost:8080/resource/David_Foster's_house>
+        rdf:type  schema:Place;
+        rdf:type  schema:Thing .
+
+page:New_Love  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/page/All_Fired_Up,_No_Place_To_Go>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/genre/Pop>
+        rdf:type  schema:Intangible;
+        rdf:type  schema:Thing .
+
+page:Now_Tour  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Al_Capps  rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Jos%C3%A9_David_Montero>
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/London,_England>
+        rdf:type  schema:Place;
+        rdf:type  schema:Thing .
+
+res:Lyric_Street  rdf:type  schema:Thing;
+        rdf:type  schema:Place .
+
+<http://localhost:8080/resource/Quakertown,_Pennsylvania,_US>
+        rdf:type  schema:Thing .
+
+res:VH1_Divas  rdf:type  schema:MusicAlbum;
+        rdf:type  schema:MusicPlaylist;
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/page/Black_Eyes,_Blue_Tears>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:The_Specials  rdf:type  schema:MusicAlbum;
+        rdf:type  schema:MusicPlaylist;
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Ka-Ching!>
+        rdf:type       schema:MusicRecording;
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Mutt_Lange;
+        schema:author  res:Shania_Twain .
+
+res:Still_The_One:_Live_From_Vegas
+        rdf:type  schema:MusicAlbum;
+        rdf:type  schema:MusicPlaylist;
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Joshua_Henry  rdf:type  schema:Thing .
+
+res:Jessica_Agombar  rdf:type  schema:Thing .
+
+page:Stranger_Things  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Come_On_Over_Tour
+        rdf:type  schema:EventSeries;
+        rdf:type  schema:Event;
+        rdf:type  schema:Series;
+        rdf:type  schema:Thing;
+        rdf:type  schema:Intangible .
+
+res:All_In_All  rdf:type  schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain .
+
+page:Rockstars  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/What_A_Way_To_Wanna_Be!>
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Mutt_Lange;
+        schema:author  res:Shania_Twain .
+
+<http://localhost:8080/resource/genre/Traditional_pop>
+        rdf:type  schema:Intangible;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Burnaby,_British_Columbia,_Canada>
+        rdf:type  schema:Thing .
+
+res:Jon_Erwin  rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Who's_Gonna_Be_Your_Girl>
+        rdf:type       schema:MusicRecording;
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain;
+        schema:author  res:Ron_Aniello;
+        schema:author  res:Matthew_Koma .
+
+<http://localhost:8080/page/Let's_Kiss_And_Make_Up>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Not_Just_A_Girl  rdf:type  schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain;
+        schema:author  res:Mark_Ralph;
+        schema:author  res:Wayne_Hector .
+
+res:Bianca_Atterberry
+        rdf:type  schema:Thing .
+
+res:Rhythm_Made_Me_Do_It
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain;
+        schema:author  res:Paul_Sabu .
+
+<http://localhost:8080/resource/Hutchinson_Field,_Grant_Park>
+        rdf:type  schema:Thing .
+
+res:Bryn_Freedman  rdf:type  schema:Thing .
+
+res:The_Highwomen  rdf:type  schema:PerformingGroup;
+        rdf:type       schema:Organization;
+        rdf:type       schema:Thing;
+        schema:member  res:Brandi_Carlile .
+
+res:Picture_FIlms  rdf:type  schema:Thing .
+
+res:Leaving_Is_The_Only_Way_Out
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain;
+        schema:author  res:Mutt_Lange .
+
+res:David_Stewart  rdf:type  schema:Thing .
+
+res:Hole_In_The_Bottle
+        schema:contributor  res:Shania_Twain;
+        rdf:type            schema:MusicRecording;
+        rdf:type            schema:CreativeWork;
+        rdf:type            schema:Thing;
+        schema:author       res:Hillary_Lindsey;
+        schema:author       res:Kelsea_Ballerini;
+        schema:author       res:Jesse_Frasure;
+        schema:author       res:Ashley_Gorley;
+        schema:author       res:Steph_Jones .
+
+res:Rounder  rdf:type  schema:Thing .
+
+res:On_Three  rdf:type  schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Shania_Twain .
+
+page:Forever_And_For_Always
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+page:Mark_McGarth  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Skip_Ewing  rdf:type  schema:Thing .
+
+res:Eja_Lange  rdf:type  schema:Thing .
+
+res:Gay_Rosenthal  rdf:type  schema:Thing .
+
+page:Harry_Hinde  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Kingdom_Story_Company
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/page/That's_The_Money>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+page:Kelsea_Ballerini
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/page/Shania_Twain's_awards_and_nominations>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Cobie_Smulders  rdf:type  schema:Thing .
+
+res:ATO  rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/genre/Documentary>
+        rdf:type  schema:Intangible;
+        rdf:type  schema:Thing .
+
+res:Daniel_Priddy  rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Albion,_Michigan,_U.S.>
+        rdf:type  schema:Thing .
+
+page:Home_Now  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Cliff_Burnstein  rdf:type  schema:Thing .
+
+res:I_Still_Believe  schema:contributor  res:Kristopher_Kimlin;
+        rdf:type            schema:CreativeWork;
+        rdf:type            schema:Thing .
+
+<http://localhost:8080/page/Queen_Of_Me_(song)>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:David_Hogan  rdf:type  schema:Thing .
+
+res:Beauty_And_The_Beast:_A_30th_Celebration
+        schema:contributor  res:Dylan_Sanford;
+        rdf:type            schema:CreativeWork;
+        rdf:type            schema:Thing .
+
+<http://localhost:8080/page/Shania_Twain_(album)>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Larry_Jordan  rdf:type  schema:Thing .
+
+res:United  rdf:type  schema:Thing .
+
+page:Greatest_Hits  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Michael_Trotter_Jr.>
+        schema:memberOf  res:The_War_And_Treaty;
+        rdf:type         schema:Thing .
+
+res:Shania_Twain:_Live
+        rdf:type  schema:MusicAlbum;
+        rdf:type  schema:MusicPlaylist;
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Lawrence_Jordan  rdf:type  schema:Thing .
+
+res:Kelsea  rdf:type  schema:MusicPlaylist;
+        rdf:type      schema:CreativeWork;
+        rdf:type      schema:Thing;
+        schema:track  res:Hole_In_The_Bottle .
+
+page:Out_Of_My_Life  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:The_Heart_Is_Blind
+        rdf:type       schema:MusicRecording;
+        rdf:type       schema:CreativeWork;
+        rdf:type       schema:Thing;
+        schema:author  res:Paul_Janz;
+        schema:author  res:Rhonda_Fleming .
+
+<http://localhost:8080/resource/genre/Contemporary>
+        rdf:type  schema:Intangible;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/page/Done_&_Dusted>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Tuckertime  rdf:type  schema:Thing .
+
+res:Queens_of_the_Stone_Age
+        rdf:type       schema:PerformingGroup;
+        rdf:type       schema:Organization;
+        rdf:type       schema:Thing;
+        schema:member  res:Josh_Homme .
+
+res:Joie_Scott  rdf:type  schema:Thing .
+
+res:Tyler_Carter  rdf:type  schema:Thing .
+
+<http://localhost:8080/resource/Lawton,_Oklahoma,_U.S.>
+        rdf:type  schema:Thing .
+
+res:A_Nonsense_Christmas_with_Sabrina_Carpenter
+        rdf:type      schema:MusicPlaylist;
+        rdf:type      schema:CreativeWork;
+        rdf:type      schema:Thing;
+        schema:track  res:Santa_Baby .
+
+<http://localhost:8080/resource/genre/Grime>
+        rdf:type  schema:Intangible;
+        rdf:type  schema:Thing .
+
+res:Bill_C._Graham  rdf:type  schema:Thing .
+
+page:Wild_And_Wicked  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Henri_Rene  rdf:type  schema:Thing .
+
+res:Sculptor_Media  rdf:type  schema:Thing .
+
+res:New_Door  rdf:type  schema:Thing .
+
+<http://localhost:8080/page/I'm_Alright>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:North_America  rdf:type  schema:Thing .
+
+res:Music_from_and_Inspired_by_Desperate_Housewives
+        rdf:type      schema:MusicPlaylist;
+        rdf:type      schema:CreativeWork;
+        rdf:type      schema:Thing;
+        schema:track  res:Shoes .
+
+<http://localhost:8080/resource/genre/Soul>
+        rdf:type  schema:Intangible;
+        rdf:type  schema:Thing .
+
+<http://localhost:8080/page/Shania_Twain_(channel)>
+        rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:Connor_McDonough  rdf:type  schema:Thing .
+
+res:Tony_Haselden  rdf:type  schema:Thing .
+
+page:Brand_New  rdf:type  schema:CreativeWork;
+        rdf:type  schema:Thing .
+
+res:The_War_And_Treaty
+        rdf:type  schema:PerformingGroup;
+        rdf:type  schema:Organization;
+        rdf:type  schema:Thing .

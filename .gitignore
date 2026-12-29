@@ -1,0 +1,8 @@
+target/
+tools/
+data/
+fuseki/run/
+*.class
+*.log
+.vscode/
+.idea/

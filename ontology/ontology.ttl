@@ -1,0 +1,87 @@
+@prefix sw:     <http://localhost:8080/ontology/> .
+@prefix schema: <https://schema.org/> .
+@prefix rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl:    <http://www.w3.org/2002/07/owl#> .
+
+# Ontologie du KG : extension de schema.org pour ce que schema.org ne couvre pas.
+
+<http://localhost:8080/ontology/> a owl:Ontology ;
+    rdfs:label "Shaniapedia KG ontology"@en .
+
+# ---------- Classes ----------
+
+sw:Single a rdfs:Class ; rdfs:subClassOf schema:MusicRecording ;
+    rdfs:label "Single"@en, "Single"@fr ;
+    rdfs:comment "A recording released as a single."@en .
+
+sw:StudioAlbum a rdfs:Class ; rdfs:subClassOf schema:MusicAlbum ;
+    rdfs:label "Studio album"@en, "Album studio"@fr ;
+    rdfs:comment "An album recorded in a studio."@en .
+
+sw:LiveAlbum a rdfs:Class ; rdfs:subClassOf schema:MusicAlbum ;
+    rdfs:label "Live album"@en, "Album en public"@fr ;
+    rdfs:comment "An album recorded live."@en .
+
+sw:DemoAlbum a rdfs:Class ; rdfs:subClassOf schema:MusicAlbum ;
+    rdfs:label "Demo album"@en, "Album de maquettes"@fr ;
+    rdfs:comment "A collection of demo recordings."@en .
+
+sw:VideoAlbum a rdfs:Class ; rdfs:subClassOf schema:MusicAlbum ;
+    rdfs:label "Video album"@en, "Album vidéo"@fr ;
+    rdfs:comment "An album released as video."@en .
+
+sw:CompilationAlbum a rdfs:Class ; rdfs:subClassOf schema:MusicAlbum ;
+    rdfs:label "Compilation album"@en, "Compilation"@fr ;
+    rdfs:comment "An album compiling previously released recordings."@en .
+
+sw:ConcertTour a rdfs:Class ; rdfs:subClassOf schema:EventSeries ;
+    rdfs:label "Concert tour"@en, "Tournée"@fr ;
+    rdfs:comment "A series of concerts, including residencies."@en .
+
+sw:YouTubeChannel a rdfs:Class ; rdfs:subClassOf schema:CreativeWork ;
+    rdfs:label "YouTube channel"@en, "Chaîne YouTube"@fr ;
+    rdfs:comment "A channel on YouTube."@en .
+
+sw:RecordingStudio a rdfs:Class ; rdfs:subClassOf schema:Place ;
+    rdfs:label "Recording studio"@en, "Studio d'enregistrement"@fr ;
+    rdfs:comment "A place where music is recorded."@en .
+
+sw:Disambiguation a rdfs:Class ; rdfs:subClassOf schema:Thing ;
+    rdfs:label "Disambiguation"@en, "Homonymie"@fr ;
+    rdfs:comment "A wiki page listing several meanings of a name."@en .
+
+# ---------- Propriétés ----------
+
+sw:songwriter a rdf:Property ; rdfs:subPropertyOf schema:author ;
+    rdfs:label "songwriter"@en, "auteur-compositeur"@fr .
+sw:featuredArtist a rdf:Property ; rdfs:subPropertyOf schema:contributor ;
+    rdfs:label "featured artist"@en, "artiste invité"@fr .
+sw:recordingDate a rdf:Property ; rdfs:label "recording date"@en, "date d'enregistrement"@fr .
+sw:aSide a rdf:Property ; rdfs:label "A-side"@en, "face A"@fr .
+sw:bSide a rdf:Property ; rdfs:label "B-side"@en, "face B"@fr .
+sw:yearsActive a rdf:Property ; rdfs:label "years active"@en, "années d'activité"@fr .
+sw:instrument a rdf:Property ; rdfs:label "instrument"@en, "instrument"@fr .
+sw:hairColor a rdf:Property ; rdfs:label "hair color"@en, "couleur des cheveux"@fr .
+sw:eyeColor a rdf:Property ; rdfs:label "eye color"@en, "couleur des yeux"@fr .
+sw:numberOfChildren a rdf:Property ; rdfs:label "number of children"@en, "nombre d'enfants"@fr .
+sw:formerMemberOf a rdf:Property ; rdfs:label "former member of"@en, "ancien membre de"@fr .
+sw:works a rdf:Property ; rdfs:label "works"@en, "œuvres"@fr .
+sw:signatureImage a rdf:Property ; rdfs:label "signature"@en, "signature"@fr .
+sw:pageImage a rdf:Property ; rdfs:label "page image"@en, "image de la page"@fr ;
+    rdfs:comment "An image displayed in the wiki page, outside the infobox."@en .
+sw:cinematographer a rdf:Property ; rdfs:subPropertyOf schema:contributor ;
+    rdfs:label "cinematographer"@en, "directeur de la photographie"@fr .
+sw:distributor a rdf:Property ; rdfs:label "distributor"@en, "distributeur"@fr .
+sw:network a rdf:Property ; rdfs:label "network"@en, "chaîne de diffusion"@fr .
+sw:boxOffice a rdf:Property ; rdfs:label "box office"@en, "recettes"@fr .
+sw:numberOfLegs a rdf:Property ; rdfs:label "number of legs"@en, "nombre d'étapes"@fr .
+sw:numberOfShows a rdf:Property ; rdfs:label "number of shows"@en, "nombre de concerts"@fr .
+sw:attendance a rdf:Property ; rdfs:label "attendance"@en, "affluence"@fr .
+sw:associatedAlbum a rdf:Property ; rdfs:label "associated album"@en, "album associé"@fr .
+sw:handle a rdf:Property ; rdfs:label "handle"@en, "identifiant"@fr .
+sw:numberOfVideos a rdf:Property ; rdfs:label "number of videos"@en, "nombre de vidéos"@fr .
+
+
+schema:track owl:inverseOf schema:inAlbum .
+schema:member owl:inverseOf schema:memberOf .
